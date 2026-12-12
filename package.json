@@ -1,0 +1,19 @@
+{
+  "name": "gitv-demo-npm",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Demo app with intentionally outdated dependencies. Test data for GitV. Do not use.",
+  "license": "MIT",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "4.17.1",
+    "lodash": "4.17.20"
+  },
+  "devDependencies": {
+    "minimist": "1.2.5"
+  }
+}
